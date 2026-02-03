@@ -1,0 +1,10 @@
+package EjemploEGIT;
+
+public class EjemploEGIT {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		System.out.println("Ejemplo de prueba EGIT");	
+		System.out.println();
+	}
+}
