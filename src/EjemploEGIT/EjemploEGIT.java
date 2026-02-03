@@ -8,5 +8,6 @@ public class EjemploEGIT {
 		System.out.println("Primer cambio desde master");
 		System.out.println("Primer cambio rama1");
 		System.out.println("Segundo cambio en master");
+		System.out.println("Segundo cambio rama1");
 	}
 }
