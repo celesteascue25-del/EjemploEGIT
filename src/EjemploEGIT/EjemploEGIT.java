@@ -6,5 +6,6 @@ public class EjemploEGIT {
 		// TODO Auto-generated method stub
 		System.out.println("Ejemplo de prueba EGIT");	
 		System.out.println("Primer cambio desde master");
+		System.out.println("Primer cambio rama1");
 	}
 }
